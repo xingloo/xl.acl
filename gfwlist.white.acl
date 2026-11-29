@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-11-28T17:37:59.948308+08:00
+# Date: 2026-11-29T17:39:37.558277+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -19052,6 +19052,7 @@
 (^|\.)snjulebu\.com
 (^|\.)snk-corp\.co\.jp
 (^|\.)snk-corp\.info
+(^|\.)snkesports\.com
 (^|\.)snkplaymore\.info
 (^|\.)snmc\.io
 (^|\.)snow\.me
