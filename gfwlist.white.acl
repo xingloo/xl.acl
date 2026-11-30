@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-11-29T17:39:37.558277+08:00
+# Date: 2026-11-30T18:49:18.630838+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -24902,8 +24902,6 @@
 (^|\.)123912\.com
 (^|\.)123952\.com
 (^|\.)123957\.com
-(^|\.)123juzi\.com
-(^|\.)123juzi\.net
 (^|\.)123pan\.cn
 (^|\.)123pan\.com
 (^|\.)123panpay\.com
@@ -32439,6 +32437,7 @@
 (^|\.)woozooo\.com
 (^|\.)woread\.com\.cn
 (^|\.)workbuddy\.cn
+(^|\.)workbuddy\.host
 (^|\.)workercn\.cn
 (^|\.)worktile\.com
 (^|\.)worldofship\.cn
