@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-02T02:20:34.301411+08:00
+# Date: 2026-12-03T07:35:12.755871+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -21676,6 +21676,7 @@
 (^|\.)viber\.co
 (^|\.)viber\.com
 (^|\.)viber\.me
+(^|\.)vibes\.ai
 (^|\.)victimsofcommunism\.org
 (^|\.)vid\.me
 (^|\.)vidble\.com
@@ -23822,6 +23823,7 @@
 (^|\.)yb-payment\.ru
 (^|\.)yccdn\.ru
 (^|\.)yclients\.com
+(^|\.)yclients\.ru
 (^|\.)ycombinator\.com
 (^|\.)ydb\.tech
 (^|\.)ydn\.com\.tw
@@ -24423,7 +24425,6 @@
 ^aod-pod-uk-live\.akamaized\.net$
 ^api-p\.videomarket\.jp$
 ^apple-tv-plus-press\.apple\.com$
-^apple\.com\.akadns\.net$
 ^as-dash-uk-live\.akamaized\.net$
 ^as-hls-uk-live\.akamaized\.net$
 ^audio-ak-spotify-com\.akamaized\.net$
@@ -24445,7 +24446,6 @@
 ^cisco\.evergage\.com$
 ^client-teamviewer-com\.trafficmanager\.net$
 ^cloudsync-prod\.s3\.amazonaws\.com$
-^configuration-lb\.ls-apple\.com\.akadns\.net$
 ^copilot-workspace\.githubnext\.com$
 ^copilotprodattachments\.blob\.core\.windows\.net$
 ^courses\.myecnu\.org$
@@ -24621,7 +24621,6 @@
 ^psg-int-centralus\.cloudapp\.net$
 ^psg-int-eastus\.cloudapp\.net$
 ^public-us-pingsx\.api\.clonoth\.com$
-^push-apple\.com\.akadns\.net$
 ^q676790b\.pmhcjk\.com$
 ^roblox-load-generator-configuration\.s3\.us-east-2\.amazonaws\.com$
 ^roovza-launches\.appsflyersdk\.com$
@@ -24685,7 +24684,6 @@
 ^widgets\.stripst\.com$
 ^wrds-www\.wharton\.upenn\.edu$
 ^ws\.audioscrobbler\.com$
-^www-cdn\.icloud\.com\.akadns\.net$
 ^www\.microsoft\.com$
 ^yangzhi\.app$
 ^zeenews-fonts\.s3\.amazonaws\.com$
@@ -26073,6 +26071,7 @@
 (^|\.)bjd\.com\.cn
 (^|\.)bjinfobank\.com
 (^|\.)bjnews\.com\.cn
+(^|\.)bjsubway\.com
 (^|\.)bjyouth\.net
 (^|\.)bkapigw\.com
 (^|\.)bkapps\.com
@@ -27127,6 +27126,7 @@
 (^|\.)ctripteam\.com
 (^|\.)ctsbw\.com
 (^|\.)ctsec\.com
+(^|\.)cttic\.cn
 (^|\.)ctvpost\.com
 (^|\.)ctwcdn\.cn
 (^|\.)ctxcdn\.cn
@@ -28064,6 +28064,7 @@
 (^|\.)gdctyiptv\.cn
 (^|\.)gdjdxy\.com
 (^|\.)gdliontech\.com
+(^|\.)gdpass\.com
 (^|\.)gdrc\.com
 (^|\.)geekbang\.org
 (^|\.)geekpark\.net
@@ -28283,6 +28284,10 @@
 (^|\.)gzctyiptv\.cn
 (^|\.)gzjkoa\.com
 (^|\.)gzlzfm\.com
+(^|\.)gzmtr\.cc
+(^|\.)gzmtr\.cn
+(^|\.)gzmtr\.com
+(^|\.)gzmtrticket\.com
 (^|\.)gztv\.com
 (^|\.)gzurl\.cn
 (^|\.)gzwanju\.com
@@ -29712,6 +29717,7 @@
 (^|\.)lingkou\.xyz
 (^|\.)linglong\.space
 (^|\.)linglonglife\.com
+(^|\.)lingnanpass\.com
 (^|\.)lingshoujia\.com
 (^|\.)lingxigames\.com
 (^|\.)lingxing\.com
@@ -31160,6 +31166,7 @@
 (^|\.)shenjing\.com
 (^|\.)shenmayouxi\.com
 (^|\.)shenzhenair\.com
+(^|\.)shenzhenmc\.com
 (^|\.)shenzhentong\.com
 (^|\.)sheui\.com
 (^|\.)shfft\.com
@@ -31468,6 +31475,7 @@
 (^|\.)szhk\.com
 (^|\.)szjlc\.cn
 (^|\.)szlcsc\.com
+(^|\.)szmc\.net
 (^|\.)sznews\.com
 (^|\.)szpgm\.com
 (^|\.)szse\.cn
@@ -32986,6 +32994,7 @@
 (^|\.)youzu\.com
 (^|\.)yowhale\.com
 (^|\.)yoyojie\.com
+(^|\.)yoyoticket\.com
 (^|\.)yoyou\.com
 (^|\.)ypppt\.com
 (^|\.)yqb\.com
