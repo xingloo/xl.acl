@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-03T07:35:12.755871+08:00
+# Date: 2026-12-04T10:42:27.217404+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.acl
 #
 
@@ -16159,6 +16159,7 @@
 (^|\.)paywb\.com
 (^|\.)paywb\.ru
 (^|\.)payypal\.com
+(^|\.)payzonaecom\.com
 (^|\.)pbabes\.com
 (^|\.)pbjar1205\.pro
 (^|\.)pbs\.org
@@ -25306,6 +25307,7 @@
 (^|\.)95598pay\.com
 (^|\.)95ykf\.com
 (^|\.)962\.net
+(^|\.)96225\.com
 (^|\.)9718\.com
 (^|\.)97973\.com
 (^|\.)97ting\.com
@@ -27171,6 +27173,8 @@
 (^|\.)cyber-bay\.cn
 (^|\.)cyber-bay\.com\.cn
 (^|\.)cybtc\.com
+(^|\.)cyctapp\.cn
+(^|\.)cyctapp\.com
 (^|\.)cydiabc\.top
 (^|\.)cyol\.com
 (^|\.)cyol\.net
@@ -27439,6 +27443,7 @@
 (^|\.)dongchediapp\.com
 (^|\.)dongdianqiu\.com
 (^|\.)dongguantoday\.com
+(^|\.)dongguantong\.com\.cn
 (^|\.)dongjiao\.cc
 (^|\.)dongjiaoapp\.com
 (^|\.)dongqiudi\.com
@@ -27877,6 +27882,7 @@
 (^|\.)flyme\.com
 (^|\.)flymeauto\.com
 (^|\.)fm365\.com
+(^|\.)fmetro\.net
 (^|\.)fn-mart\.com
 (^|\.)fnjiasu\.com
 (^|\.)fnnas\.com
@@ -28019,6 +28025,7 @@
 (^|\.)fymallqa9\.com
 (^|\.)fzaqjy\.com
 (^|\.)fzfinancing\.com
+(^|\.)fzmtr\.com
 (^|\.)fzwqq\.com
 (^|\.)g\.cn
 (^|\.)gaapqcloud\.com
@@ -28291,6 +28298,8 @@
 (^|\.)gztv\.com
 (^|\.)gzurl\.cn
 (^|\.)gzwanju\.com
+(^|\.)gzyct\.com
+(^|\.)gzyctyxgs\.cn
 (^|\.)gzyowin\.com
 (^|\.)h2os\.com
 (^|\.)h3c\.com
@@ -28460,6 +28469,7 @@
 (^|\.)hlgdata\.com
 (^|\.)hlzqgs\.com
 (^|\.)hm\.com\.cn
+(^|\.)hmhpay\.com
 (^|\.)hmxs\.cn
 (^|\.)hn-cbec\.com
 (^|\.)hnacargo\.com
@@ -28677,6 +28687,11 @@
 (^|\.)hzchengdun\.net
 (^|\.)hzdtv\.tv
 (^|\.)hzman\.net
+(^|\.)hzmetro\.cn
+(^|\.)hzmetro\.com
+(^|\.)hzmetro\.com\.cn
+(^|\.)hzmetro\.net
+(^|\.)i-amtr\.com
 (^|\.)i2oo\.cn
 (^|\.)i360mall\.com
 (^|\.)i3839\.com
@@ -30178,6 +30193,8 @@
 (^|\.)mtime\.cn
 (^|\.)mtime\.com
 (^|\.)mting\.info
+(^|\.)mtr\.bj\.cn
+(^|\.)mtrsz\.com\.cn
 (^|\.)mtyun\.com
 (^|\.)mucang\.cn
 (^|\.)mucfc\.com
@@ -31137,6 +31154,7 @@
 (^|\.)shang360\.com
 (^|\.)shangc\.net
 (^|\.)shanghaidisneyresort\.com
+(^|\.)shanghaipass\.com\.cn
 (^|\.)shanghairc\.com
 (^|\.)shanghongbei\.com
 (^|\.)shangshi360\.com
@@ -31475,6 +31493,7 @@
 (^|\.)szhk\.com
 (^|\.)szjlc\.cn
 (^|\.)szlcsc\.com
+(^|\.)szlhtram\.com
 (^|\.)szmc\.net
 (^|\.)sznews\.com
 (^|\.)szpgm\.com
@@ -32770,9 +32789,14 @@
 (^|\.)xlcx\.cn
 (^|\.)xmcdn\.com
 (^|\.)xmcimg\.com
+(^|\.)xmecard\.com
+(^|\.)xmgdjt\.com\.cn
+(^|\.)xmgdjt\.net
+(^|\.)xmgdjt\.net\.cn
 (^|\.)xmhouse\.com
 (^|\.)xmoj\.tech
 (^|\.)xn--7hvy28f\.cn
+(^|\.)xn--ces58mzziik1c\.com
 (^|\.)xn--czrs0t4phtr3a\.cn
 (^|\.)xn--fiq53l6wcx3kp9bc7joo6apn8a\.cn
 (^|\.)xn--fiq53l6wcx3kp9bc7joo6apn8a\.xn--fiqs8s
@@ -32848,6 +32872,7 @@
 (^|\.)yamaxun\.cn
 (^|\.)yamibo\.com
 (^|\.)yandex-ad\.cn
+(^|\.)yangct\.cn
 (^|\.)yangkeduo\.com
 (^|\.)yangshipin\.cn
 (^|\.)yangtse\.com
