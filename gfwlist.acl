@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-09T21:57:23.752553+08:00
+# Date: 2026-12-11T00:09:54.136518+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.acl
 #
 
@@ -15270,7 +15270,6 @@
 (^|\.)ntp\.t\.ring\.gr\.jp
 (^|\.)ntp\.tohoku\.ac\.jp
 (^|\.)ntp\.tut\.ac\.jp
-(^|\.)ntp\.ufe\.cz
 (^|\.)ntp0\.ring\.gr\.jp
 (^|\.)ntp1\.jst\.mfeed\.ad\.jp
 (^|\.)ntp1\.plala\.or\.jp
@@ -20520,7 +20519,6 @@
 (^|\.)time-messenger\.ru
 (^|\.)time\.com
 (^|\.)time\.gov
-(^|\.)time\.nrc\.ca
 (^|\.)timefxapp\.com
 (^|\.)timerbank\.ru
 (^|\.)timesmembership\.com
@@ -24580,8 +24578,8 @@
 ^mscrl\.microsoft\.com$
 ^muse\.jhu\.edu$
 ^nbbb1bb7\.pmhcjk\.com$
-^ntp-c\.colorado\.edu$
 ^ntp\.time\.nl$
+^ntp\.ufe\.cz$
 ^ntp0\.ntp-servers\.net$
 ^ntp1\.ntp-servers\.net$
 ^ntp1\.time\.nl$
@@ -24670,6 +24668,7 @@
 ^time\.chu\.nrc\.ca$
 ^time\.euro\.apple\.com$
 ^time\.hko\.hk$
+^time\.nrc\.ca$
 ^time\.smg\.gov\.mo$
 ^time\.ufe\.cz$
 ^time\.windows\.com$
@@ -24677,10 +24676,6 @@
 ^ubisoft-orbit-savegames\.s3\.amazonaws\.com$
 ^ubisoft-uplay-savegames\.s3\.amazonaws\.com$
 ^ubisoft\.siteintercept\.qualtrics\.com$
-^ut1-time\.colorado\.edu$
-^utcnist\.colorado\.edu$
-^utcnist2\.colorado\.edu$
-^utcnist3\.colorado\.edu$
 ^uts-api\.itunes\.apple\.com$
 ^ve-dash-uk-live\.akamaized\.net$
 ^ve-uhd-push-uk-live\.akamaized\.net$
@@ -30855,6 +30850,7 @@
 (^|\.)qingstor\.com
 (^|\.)qingting\.fm
 (^|\.)qingtingai\.net
+(^|\.)qingtingfm\.com
 (^|\.)qingtingtrip\.com
 (^|\.)qingzhouip\.com
 (^|\.)qiniu\.com
