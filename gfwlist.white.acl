@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-11T00:09:54.136518+08:00
+# Date: 2026-12-13T00:16:15.471567+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -3874,6 +3874,7 @@
 (^|\.)busybox\.net
 (^|\.)buyaltera\.com
 (^|\.)buyfast-paysmart\.net
+(^|\.)buygpt\.pro
 (^|\.)buyingfacebooklikes\.com
 (^|\.)buyitnow\.com
 (^|\.)buyitnow\.net
@@ -17407,6 +17408,7 @@
 (^|\.)qwant\.de
 (^|\.)qwant\.fr
 (^|\.)qwant\.it
+(^|\.)qwen\.com
 (^|\.)qysg\.cc
 (^|\.)qysg7\.buzz
 (^|\.)qysg8\.buzz
