@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-15T00:36:54.050067+08:00
+# Date: 2026-12-16T04:59:33.094653+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -20532,6 +20532,7 @@
 (^|\.)timestalks\.com
 (^|\.)timeweb\.cloud
 (^|\.)timeweb\.com
+(^|\.)timeweb\.org
 (^|\.)timeweb\.tech
 (^|\.)timewebcloud\.kz
 (^|\.)timi1\.me
@@ -20985,11 +20986,14 @@
 (^|\.)tw-blog\.com
 (^|\.)tw\.jiepang\.com
 (^|\.)tw01\.org
+(^|\.)tw1\.ru
+(^|\.)tw1\.su
 (^|\.)tw985\.com
 (^|\.)twapperkeeper\.com
 (^|\.)twaud\.io
 (^|\.)twavking\.com
 (^|\.)twblogger\.com
+(^|\.)twc1\.net
 (^|\.)twca\.com\.tw
 (^|\.)twcomix\.com
 (^|\.)twcstorage\.ru
@@ -21238,6 +21242,7 @@
 (^|\.)uncyclopedia\.tw
 (^|\.)underhentai\.net
 (^|\.)underwoodammo\.com
+(^|\.)undetectable\.ai
 (^|\.)unext-info\.jp
 (^|\.)unext\.co\.jp
 (^|\.)unext\.jp
@@ -22547,6 +22552,7 @@
 (^|\.)webshare\.io
 (^|\.)website-files\.com
 (^|\.)website\.new
+(^|\.)webtm\.ru
 (^|\.)webtoons\.com
 (^|\.)webtoonscorp\.com
 (^|\.)webtype\.com
@@ -23996,6 +24002,7 @@
 (^|\.)youtrack\.cloud
 (^|\.)youtrannytube\.com
 (^|\.)youtu\.be
+(^|\.)youtube-3rd-party\.com
 (^|\.)youtube-nocookie\.com
 (^|\.)youtube\.ae
 (^|\.)youtube\.al
@@ -25301,7 +25308,6 @@
 (^|\.)8m2\.net
 (^|\.)8n82b\.cn
 (^|\.)8uri\.cn
-(^|\.)900\.la
 (^|\.)900cha\.com
 (^|\.)91\.com
 (^|\.)917\.com
