@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-16T04:59:33.094653+08:00
+# Date: 2026-12-16T21:00:04.851988+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -15692,6 +15692,7 @@
 (^|\.)open\.firstory\.me
 (^|\.)openai\.com
 (^|\.)openai\.org
+(^|\.)openaifoundation\.org
 (^|\.)openaimerge\.com
 (^|\.)openamt\.com
 (^|\.)openapi-quote\.longbridge\.cn
