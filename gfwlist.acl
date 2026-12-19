@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-18T15:32:27.843889+08:00
+# Date: 2026-12-19T15:15:07.930564+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.acl
 #
 
@@ -3543,6 +3543,7 @@
 (^|\.)boldgrid\.com
 (^|\.)bolehvpn\.net
 (^|\.)bollywoodlife\.com
+(^|\.)bolt\.new
 (^|\.)boltdns\.net
 (^|\.)bondagecomixxx\.net
 (^|\.)bondagesex-xxx\.com
@@ -9402,6 +9403,8 @@
 (^|\.)gopivotal\.com
 (^|\.)gopivotal\.net
 (^|\.)goporngate\.com
+(^|\.)goq\.co\.jp
+(^|\.)goqsystem\.com
 (^|\.)goragay\.com
 (^|\.)gordonmoore\.com
 (^|\.)goreforum\.com
@@ -11574,6 +11577,7 @@
 (^|\.)itmedia\.co\.jp
 (^|\.)itnel\.com
 (^|\.)itripto\.com
+(^|\.)itsacg\.com
 (^|\.)itsbetterwhenyouwinit\.com
 (^|\.)itsfuck\.com
 (^|\.)itshidden\.com
@@ -12865,6 +12869,9 @@
 (^|\.)lostbetsgames\.com
 (^|\.)lotcrap\.com
 (^|\.)louisvuitton\.com
+(^|\.)lovable\.app
+(^|\.)lovable\.dev
+(^|\.)lovableproject\.com
 (^|\.)lovart\.ai
 (^|\.)love-sextoys\.co\.uk
 (^|\.)love4porn\.com
@@ -18684,6 +18691,7 @@
 (^|\.)sh-xuxingda\.com
 (^|\.)sh83\.xyz
 (^|\.)shadbase\.com
+(^|\.)shadcn\.com
 (^|\.)shadeyouvpn\.com
 (^|\.)shadowcomplex\.com
 (^|\.)shadowlaunch\.com
@@ -20987,6 +20995,7 @@
 (^|\.)turbogvideos\.com
 (^|\.)turbohide\.com
 (^|\.)turbopages\.org
+(^|\.)turborepo\.dev
 (^|\.)turborepo\.org
 (^|\.)turbotax\.com
 (^|\.)turkeyblocks\.org
@@ -21444,6 +21453,9 @@
 (^|\.)v\.gd
 (^|\.)v\.ps
 (^|\.)v\.recipes
+(^|\.)v0\.app
+(^|\.)v0\.com
+(^|\.)v0\.dev
 (^|\.)v2\.help
 (^|\.)v2\.hysteria\.network
 (^|\.)v2ex\.co
@@ -21615,7 +21627,9 @@
 (^|\.)vepornhd\.club
 (^|\.)veporno\.net
 (^|\.)vercel-dns\.com
+(^|\.)vercel-insights\.com
 (^|\.)vercel-status\.com
+(^|\.)vercel-storage\.com
 (^|\.)vercel\.app
 (^|\.)vercel\.blog
 (^|\.)vercel\.com
@@ -25497,6 +25511,8 @@
 (^|\.)andfx\.cn
 (^|\.)andfx\.net
 (^|\.)anfensi\.com
+(^|\.)anfutong\.cn
+(^|\.)anfutong\.com\.cn
 (^|\.)anhuinews\.com
 (^|\.)anhuiyun\.com
 (^|\.)animetamashi\.cn
@@ -25860,6 +25876,8 @@
 (^|\.)beatsbydre\.com\.cn
 (^|\.)beatsep\.cn
 (^|\.)beckyroom\.com
+(^|\.)beibao\.cn
+(^|\.)beibao\.com\.cn
 (^|\.)beie\.org
 (^|\.)beifangsl\.cn
 (^|\.)beihaidc\.com
@@ -27758,6 +27776,7 @@
 (^|\.)filez\.com
 (^|\.)filmorigin\.com
 (^|\.)fimmu\.com
+(^|\.)financialsoccer\.com\.cn
 (^|\.)finchina\.com
 (^|\.)finclip\.com
 (^|\.)findlaw\.cn
@@ -27767,6 +27786,8 @@
 (^|\.)fixdown\.com
 (^|\.)fjctyiptv\.cn
 (^|\.)fjsen\.com
+(^|\.)flashcat\.cloud
+(^|\.)flashduty\.com
 (^|\.)flgff\.cn
 (^|\.)fliggy\.com
 (^|\.)flowus\.cn
@@ -29811,6 +29832,8 @@
 (^|\.)marscode\.com\.cn
 (^|\.)mashangfangxin\.com
 (^|\.)mashort\.cn
+(^|\.)mastercard\.cn
+(^|\.)mastercard\.com\.cn
 (^|\.)matpool\.com
 (^|\.)matpool\.net
 (^|\.)max-c\.com
@@ -30474,6 +30497,12 @@
 (^|\.)paperang\.com
 (^|\.)papocket\.com
 (^|\.)paydxm\.com
+(^|\.)paypal\.com\.cn
+(^|\.)paypal\.net\.cn
+(^|\.)paypal\.org\.cn
+(^|\.)paypalcommunity\.cn
+(^|\.)paypalhere\.cn
+(^|\.)paypalhere\.com\.cn
 (^|\.)pbccrc\.org\.cn
 (^|\.)pbiwebcontent\.cn
 (^|\.)pc6\.com
@@ -30595,8 +30624,13 @@
 (^|\.)ppximg\.com
 (^|\.)ppxstatic\.com
 (^|\.)ppxvod\.com
+(^|\.)practicalmoneyskills\.cn
+(^|\.)practicalmoneyskills\.com\.cn
 (^|\.)prestodb-china\.com
 (^|\.)prestodb\.net\.cn
+(^|\.)priceless\.com\.cn
+(^|\.)pricelessbeijing\.cn
+(^|\.)pricelessbeijing\.com\.cn
 (^|\.)primeday\.cn
 (^|\.)primeday\.com\.cn
 (^|\.)privateapi\.xyz
@@ -31810,6 +31844,7 @@
 (^|\.)trae\.guru
 (^|\.)trafficmanager\.cn
 (^|\.)traveldaily\.cn
+(^|\.)travelex\.com\.cn
 (^|\.)travelsky\.com\.cn
 (^|\.)travelskymobile\.cn
 (^|\.)tripcdn\.cn
@@ -32093,6 +32128,12 @@
 (^|\.)vipmro\.com
 (^|\.)vipmro\.net
 (^|\.)vipstatic\.com
+(^|\.)visa\.cn
+(^|\.)visa\.com\.cn
+(^|\.)visainfinite\.cn
+(^|\.)visapay\.cn
+(^|\.)visaplatinum\.cn
+(^|\.)visaplatinum\.com\.cn
 (^|\.)vistopia\.com\.cn
 (^|\.)viviv\.com
 (^|\.)vivo\.cn
@@ -32693,6 +32734,7 @@
 (^|\.)xmhouse\.com
 (^|\.)xmoj\.tech
 (^|\.)xn--7hvy28f\.cn
+(^|\.)xn--bnq297cix3a\.cn
 (^|\.)xn--ces58mzziik1c\.com
 (^|\.)xn--czrs0t4phtr3a\.cn
 (^|\.)xn--fiq53l6wcx3kp9bc7joo6apn8a\.cn
@@ -32707,6 +32749,7 @@
 (^|\.)xn--r70as2s\.xn--fiqs8s
 (^|\.)xn0\.cc
 (^|\.)xnpic\.com
+(^|\.)xoom\.net\.cn
 (^|\.)xopenbeta\.com
 (^|\.)xoyo\.com
 (^|\.)xoyocdn\.com
