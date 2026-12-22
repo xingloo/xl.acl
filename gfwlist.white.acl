@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-21T16:07:54.929815+08:00
+# Date: 2026-12-22T16:13:53.014645+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -22178,6 +22178,7 @@
 (^|\.)voicettank\.org
 (^|\.)vokevr\.com
 (^|\.)vol\.moe
+(^|\.)volna\.top
 (^|\.)volvo-truck\.nl
 (^|\.)volvo\.ca
 (^|\.)volvo\.com
