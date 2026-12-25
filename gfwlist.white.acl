@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-22T16:13:53.014645+08:00
+# Date: 2026-12-25T16:21:43.304112+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -2828,6 +2828,7 @@
 (^|\.)binance\.vision
 (^|\.)binanceapi\.com
 (^|\.)binancecnt\.com
+(^|\.)binancefuture\.com
 (^|\.)binanceru\.net
 (^|\.)binancezh\.be
 (^|\.)binancezh\.biz
@@ -5618,6 +5619,7 @@
 (^|\.)delltechnologies\.com
 (^|\.)delltechnologiescapital\.com
 (^|\.)delltechnologiesworld\.com
+(^|\.)delta-dubbing\.online
 (^|\.)deltacredit\.ru
 (^|\.)deluxe\.com\.hk
 (^|\.)delvenetworks\.com
@@ -17731,6 +17733,7 @@
 (^|\.)redditspace\.com
 (^|\.)redditstatic\.com
 (^|\.)redditstatus\.com
+(^|\.)reddituploads\.com
 (^|\.)redfaptube\.com
 (^|\.)redgifs\.com
 (^|\.)redhat\.com
@@ -21656,6 +21659,7 @@
 (^|\.)veporn\.com
 (^|\.)vepornhd\.club
 (^|\.)veporno\.net
+(^|\.)vercel-analytics\.com
 (^|\.)vercel-dns\.com
 (^|\.)vercel-insights\.com
 (^|\.)vercel-status\.com
@@ -21665,6 +21669,7 @@
 (^|\.)vercel\.com
 (^|\.)vercel\.dev
 (^|\.)vercel\.events
+(^|\.)vercel\.link
 (^|\.)vercel\.live
 (^|\.)vercel\.pub
 (^|\.)vercel\.sh
