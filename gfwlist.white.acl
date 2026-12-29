@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-28T17:03:44.367728+08:00
+# Date: 2026-12-29T16:57:41.944216+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -879,6 +879,7 @@
 (^|\.)adpornu\.xyz
 (^|\.)ads-pixiv\.net
 (^|\.)ads-twitter\.com
+(^|\.)ads\.yandex
 (^|\.)adsadvisor\.io
 (^|\.)adsense\.com
 (^|\.)adsensecustomsearchads\.com
@@ -893,6 +894,7 @@
 (^|\.)adtcc\.com
 (^|\.)adtidy\.net
 (^|\.)adtidy\.org
+(^|\.)adtrafficquality\.google
 (^|\.)adult-doujin-free-information-bureau\.officialblog\.jp
 (^|\.)adult-h\.com
 (^|\.)adult-home-videos\.com
@@ -2315,7 +2317,6 @@
 (^|\.)aziani\.com
 (^|\.)azirevpn\.com
 (^|\.)aznude\.com
-(^|\.)azurecr\.io
 (^|\.)azurewebsites\.net
 (^|\.)b-cdn\.net
 (^|\.)b-eroland\.net
@@ -11088,6 +11089,7 @@
 (^|\.)imtintl\.com
 (^|\.)imzog\.com
 (^|\.)in-bank\.ru
+(^|\.)in\.applicationinsights\.azure\.com
 (^|\.)inaporn\.com
 (^|\.)inasian\.club
 (^|\.)inbox\.ru
@@ -12840,6 +12842,7 @@
 (^|\.)localxlist\.org
 (^|\.)lockestek\.com
 (^|\.)lockobank\.ru
+(^|\.)log-upload-os\.hoyoverse\.com
 (^|\.)log\.rw
 (^|\.)logi\.com
 (^|\.)logicool\.co\.jp
@@ -14613,6 +14616,7 @@
 (^|\.)namethatpornad\.com
 (^|\.)namu\.wiki
 (^|\.)nan-net\.com
+(^|\.)nano\.org
 (^|\.)nanopool\.org
 (^|\.)nantobank\.co\.jp
 (^|\.)nanyang\.com
@@ -17804,6 +17808,7 @@
 (^|\.)regiongold\.com
 (^|\.)registerhulu\.com
 (^|\.)registeridm\.com
+(^|\.)regprivate\.ru
 (^|\.)reiporno\.com
 (^|\.)relateiq\.com
 (^|\.)religionnews\.com
@@ -19702,6 +19707,7 @@
 (^|\.)steemit\.com
 (^|\.)steezylist\.com
 (^|\.)steganos\.com
+(^|\.)stel\.com
 (^|\.)stellasora\.global
 (^|\.)stellasora\.jp
 (^|\.)stepdaughter\.love
@@ -21474,6 +21480,7 @@
 (^|\.)usvimosquito\.com
 (^|\.)usvimosquitoproject\.com
 (^|\.)utdstc\.com
+(^|\.)utopia\.cool
 (^|\.)utopianpal\.com
 (^|\.)uug22\.com
 (^|\.)uug23\.com
@@ -21530,6 +21537,7 @@
 (^|\.)v2\.hysteria\.network
 (^|\.)v2ex\.co
 (^|\.)v2ex\.com
+(^|\.)v2ex\.pro
 (^|\.)v2fly\.org
 (^|\.)v2ph\.com
 (^|\.)v2ray\.com
@@ -24613,6 +24621,7 @@
 ^crl\.versign\.net$
 ^databank\.worldbank\.org$
 ^datarouter\.apps\.netherrealm\.com$
+^dc\.applicationinsights\.azure\.com$
 ^deribit\.cdn\.prismic\.io$
 ^deutschewelle\.h-cdn\.com$
 ^dl\.begellhouse\.com$
@@ -24631,6 +24640,7 @@
 ^licdn\.cn\.cdn20\.com$
 ^link\.theplatform\.com$
 ^live-patreon-marketing\.pantheonsite\.io$
+^live\.applicationinsights\.azure\.com$
 ^medone-education\.thieme\.com$
 ^muse\.jhu\.edu$
 ^nbbb1bb7\.pmhcjk\.com$
@@ -24841,6 +24851,7 @@
 ^epicgames-download[0-9]\.akamaized\.net$
 ^ewcdn[0-9]+\.nowe\.com$
 ^hses[1-7]?\.akamaized\.net$
+^productionresultssa[0-9]+\.blob\.core\.windows\.net$
 
 [bypass_list]
 
@@ -25424,6 +25435,7 @@
 (^|\.)aihuishou\.com
 (^|\.)aiketour\.com
 (^|\.)aiops\.com
+(^|\.)aipage\.cn
 (^|\.)aipage\.com
 (^|\.)aipai\.com
 (^|\.)aiqicha\.cn
@@ -25554,6 +25566,12 @@
 (^|\.)allflow\.cn
 (^|\.)allhistory\.com
 (^|\.)alloyteam\.com
+(^|\.)allsaints\.group
+(^|\.)allsaints\.site
+(^|\.)allsaints\.tv
+(^|\.)allsaintsapp\.cn
+(^|\.)allsaintsm\.com
+(^|\.)allsaintsmusic\.com
 (^|\.)allwinnertech\.com
 (^|\.)allyes\.com
 (^|\.)alookweb\.com
@@ -25719,6 +25737,11 @@
 (^|\.)asklink\.com
 (^|\.)asktug\.com
 (^|\.)asmlink\.cn
+(^|\.)asofme\.cn
+(^|\.)asofme\.com
+(^|\.)asofone\.cn
+(^|\.)asofone\.com
+(^|\.)asofone\.xyz
 (^|\.)assoc-amazon\.cn
 (^|\.)astral-vector\.com
 (^|\.)asus\.com\.cn
@@ -25847,6 +25870,7 @@
 (^|\.)baidupan\.com
 (^|\.)baidupcs\.com
 (^|\.)baidustatic\.com
+(^|\.)baiduyijian\.com
 (^|\.)baiduyuncdn\.cn
 (^|\.)baiduyuncdn\.com
 (^|\.)baiduyuncdn\.net
@@ -25912,6 +25936,7 @@
 (^|\.)bce-cdn\.com
 (^|\.)bce-cdn\.net
 (^|\.)bcebos\.com
+(^|\.)bcehost\.com
 (^|\.)bcelive\.com
 (^|\.)bcfmglobal\.com
 (^|\.)bcvbw\.com
@@ -26391,6 +26416,7 @@
 (^|\.)cczq\.net
 (^|\.)cd120\.com
 (^|\.)cd120\.info
+(^|\.)cddyjy\.com
 (^|\.)cdkeynogap\.com
 (^|\.)cdn-go\.cn
 (^|\.)cdn\.jetbrains\.com
@@ -26571,6 +26597,7 @@
 (^|\.)cgames\.com
 (^|\.)cgbchina\.com\.cn
 (^|\.)cgigc\.com\.cn
+(^|\.)cgsan\.com
 (^|\.)cgws\.com
 (^|\.)cgyouxi\.com
 (^|\.)ch\.com
@@ -26919,6 +26946,7 @@
 (^|\.)cmread\.com
 (^|\.)cmvideo\.cn
 (^|\.)cn-beijing\.aliyuncs\.com
+(^|\.)cn-beijing\.maas\.aliyuncs\.com
 (^|\.)cn-cdn1\.skymansion\.net
 (^|\.)cn-chengdu\.aliyuncs\.com
 (^|\.)cn-guangzhou\.aliyuncs\.com
@@ -27182,6 +27210,7 @@
 (^|\.)cydiabc\.top
 (^|\.)cyol\.com
 (^|\.)cyol\.net
+(^|\.)cysuo\.com
 (^|\.)cyts\.com
 (^|\.)cytxl\.com\.cn
 (^|\.)cyzone\.cn
@@ -27221,6 +27250,7 @@
 (^|\.)daojia\.com
 (^|\.)daotudashi\.com
 (^|\.)daovoice\.io
+(^|\.)dashscope\.aliyuncs\.com
 (^|\.)datacon\.org\.cn
 (^|\.)dataeye\.com
 (^|\.)datasea\.cn
@@ -27464,6 +27494,7 @@
 (^|\.)doubanio\.com
 (^|\.)doubao-dev\.com
 (^|\.)doubao\.com
+(^|\.)doubao\.link
 (^|\.)doubaoapps\.com
 (^|\.)doubaocdn\.com
 (^|\.)doubo03\.com
@@ -29368,6 +29399,7 @@
 (^|\.)kcdnvip\.com
 (^|\.)kcttpa\.com
 (^|\.)kd100\.com
+(^|\.)kdgalaxy\.com
 (^|\.)kdocs\.cn
 (^|\.)kdslife\.com
 (^|\.)ke\.com
@@ -30087,6 +30119,7 @@
 (^|\.)mingyuanfund\.com
 (^|\.)mingyuanyun\.com
 (^|\.)minhangshi\.com
+(^|\.)minimax\.cn
 (^|\.)minimaxi\.com
 (^|\.)miniso\.cn
 (^|\.)minisohome\.cn
@@ -30137,6 +30170,7 @@
 (^|\.)modelarts-maas\.cn
 (^|\.)modelarts-maas\.com
 (^|\.)modelers\.cn
+(^|\.)modelscope\.cn
 (^|\.)modernjs\.cn
 (^|\.)modex\.com\.cn
 (^|\.)moedu\.com
@@ -30816,6 +30850,7 @@
 (^|\.)qianuni\.com
 (^|\.)qianwen\.com
 (^|\.)qianwenai\.com
+(^|\.)qianwenaiapi\.com
 (^|\.)qianxin\.com
 (^|\.)qianxincdn\.com
 (^|\.)qianxuecloud\.com
@@ -31272,6 +31307,7 @@
 (^|\.)si12333\.cn
 (^|\.)sichuanair\.com
 (^|\.)sifou\.com
+(^|\.)siliconflow\.cn
 (^|\.)simei8\.com
 (^|\.)simuwang\.com
 (^|\.)sina\.cn
@@ -31703,6 +31739,7 @@
 (^|\.)tencentcloudapi\.com
 (^|\.)tencentcloudclub\.com
 (^|\.)tencentcloudcr\.com
+(^|\.)tencentcloudmaas\.com
 (^|\.)tencentcloudmarket\.com
 (^|\.)tencentcloudns\.com
 (^|\.)tencentcloudsec\.com
@@ -31721,6 +31758,7 @@
 (^|\.)tencentelasticsearch\.com
 (^|\.)tencentid\.com
 (^|\.)tencentidentity\.com
+(^|\.)tencentmaas\.com
 (^|\.)tencentmiying\.com
 (^|\.)tencentmusic\.com
 (^|\.)tencentproxy\.com
@@ -32979,6 +33017,7 @@
 (^|\.)yinxiang\.com
 (^|\.)yinyuetai\.com
 (^|\.)yinzhaowang\.com
+(^|\.)yiqiaigc\.com
 (^|\.)yiqianbao\.com
 (^|\.)yiqifa\.com
 (^|\.)yiqifa\.org
@@ -33349,6 +33388,7 @@
 (^|\.)zjshulong\.com
 (^|\.)zjstv\.com
 (^|\.)zjxhedu\.com
+(^|\.)zjxingyun\.xin
 (^|\.)zjytxd\.cn
 (^|\.)zjytxp\.cn
 (^|\.)zjzs\.net
@@ -33570,6 +33610,7 @@
 ^dd-cdn\.origin-apple\.com\.akadns\.net$
 ^dejavu\.apple\.com$
 ^developer\.microsoft\.com$
+^device-config\.pcms\.apple\.com$
 ^devimages-cdn\.apple\.com$
 ^devstreaming-cdn\.apple\.com$
 ^dg-meta\.video\.google\.com$
