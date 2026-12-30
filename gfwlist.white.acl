@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-29T16:57:41.944216+08:00
+# Date: 2026-12-30T16:50:04.255707+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -11089,7 +11089,6 @@
 (^|\.)imtintl\.com
 (^|\.)imzog\.com
 (^|\.)in-bank\.ru
-(^|\.)in\.applicationinsights\.azure\.com
 (^|\.)inaporn\.com
 (^|\.)inasian\.club
 (^|\.)inbox\.ru
@@ -22182,6 +22181,7 @@
 (^|\.)vmwservices\.com
 (^|\.)vmwxw\.com
 (^|\.)vnanchoi\.ca
+(^|\.)vneshtbank\.ru
 (^|\.)vnet\.link
 (^|\.)vnware\.net
 (^|\.)voa\.gov
@@ -24621,7 +24621,6 @@
 ^crl\.versign\.net$
 ^databank\.worldbank\.org$
 ^datarouter\.apps\.netherrealm\.com$
-^dc\.applicationinsights\.azure\.com$
 ^deribit\.cdn\.prismic\.io$
 ^deutschewelle\.h-cdn\.com$
 ^dl\.begellhouse\.com$
@@ -24640,7 +24639,6 @@
 ^licdn\.cn\.cdn20\.com$
 ^link\.theplatform\.com$
 ^live-patreon-marketing\.pantheonsite\.io$
-^live\.applicationinsights\.azure\.com$
 ^medone-education\.thieme\.com$
 ^muse\.jhu\.edu$
 ^nbbb1bb7\.pmhcjk\.com$
